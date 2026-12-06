@@ -39,7 +39,7 @@ a:hover {
 .grid_lg { max-width: 100%; display: grid; gap: 1rem; }
 
 .align_start { align-items: flex-start!important; display: flex; flex-wrap: wrap; }
-.align_bottom { align-items: flex-end!important; display: flex; flex-wrap: wrap; }
+.align_bottom { align-items: flex-end!important; display: flex; flex-wrap: wrap; ;}
 
 /* ==========================================================================
    Typography and text utilities
@@ -201,7 +201,7 @@ a:hover {
 #footer { margin-top: 8rem; padding-bottom: 2rem; }
 /* Footer emoji links to side projects, each with a hover tooltip. */
 .emoji_links { display: flex; gap: 1.2rem; }
-.emoji_link { font-size: 1.6rem; line-height: 1; }
+.emoji_link { font-size: 1.6rem; line-height: 1.5; }
 
 .tooltip { position: relative; display: inline-block; }
 .tooltip .tooltiptext {
