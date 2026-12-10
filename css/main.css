@@ -91,11 +91,12 @@ a:hover {
 .instagram { height: 460px; }
 .youtube_container { position: relative; overflow: hidden; width: 100%; padding-top: 56.25%; }
 .youtube_responsive { position: absolute; top: 0; left: 0; bottom: 0; right: 0; width: 100%; height: 100%; background-color: hsla(200,5%,78%,.2); }
-.video_tabs { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-bottom: 0.8rem; }
-.video_tabs [role="tab"] { font: inherit; font-weight: 600; color: rgb(105, 101, 122); background: none; border: 0; border-bottom: 3px solid transparent; padding: 0 0 4px; cursor: pointer; }
-.video_tabs [role="tab"]:hover { color: rgba(0,0,0,.84); }
-.video_tabs [role="tab"][aria-selected="true"] { color: rgba(0,0,0,.84); border-bottom-color: rgba(0,0,0,.84); }
-.video_tabs [role="tab"]:focus-visible { outline: 3px solid #400eeb; outline-offset: 4px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-bottom: 0.8rem; }
+.tabs [role="tab"] { font: inherit; font-weight: 600; color: rgb(105, 101, 122); background: none; border: 0; border-bottom: 3px solid transparent; padding: 0 0 4px; cursor: pointer; }
+.tabs [role="tab"]:hover { color: rgba(0,0,0,.84); }
+.tabs [role="tab"][aria-selected="true"] { color: rgba(0,0,0,.84); border-bottom-color: rgba(0,0,0,.84); }
+.tabs [role="tab"]:focus-visible { outline: 3px solid #400eeb; outline-offset: 4px; }
+[role="tabpanel"] > p:last-child { margin-bottom: 0; }
 .divider_scribble { display: block; width: 100%; height: 12px; margin: 2rem 0; background: url("../img/doodle-line.svg") center / 100% 100% no-repeat; pointer-events: none; }
 
 /* ==========================================================================

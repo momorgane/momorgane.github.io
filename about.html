@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Schibsted+Grotesk:wght@600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/main.css">
+  <script src="js/tabs.js" defer></script>
 </head>
 
 <body>
@@ -73,17 +74,17 @@
   <p>I like to tinker with emerging trends through side projects: they give me a different perspective on technology and entrepreneurship. Here are a few things I've done.</p>
   <div class="grid_md mt_2">
     <div class="pillar">
-      <img src="img/more7.jpg" class="maker_img img_cover" alt="Granny squares made in crochet">
+      <img src="img/more7.jpg" loading="lazy" class="maker_img img_cover" alt="Granny squares made in crochet">
       <p><a href="https://www.tiktok.com/@morganepeng">MorganeYarn 🧶</a></p>
       <p>My one-person crochet business that I started after accidentally going viral on social media. I enjoy experimenting with product creation, e-commerce and craft communities.</p>
     </div>
     <div class="pillar">
-      <img src="img/more8.jpg" class="maker_img img_cover" alt="Drawing rewards for a video game">
+      <img src="img/more8.jpg" loading="lazy" class="maker_img img_cover" alt="Drawing rewards for a video game">
       <p><a href="https://www.koruldia.com">Koruldia 🎮</a></p>
       <p>I helped crowdfund this indie video game and have been contributing artwork every now and then.</p>
     </div>
     <div class="pillar">
-      <img src="img/more9.jpg" class="maker_img img_cover" alt="SVG animation of a Pikachu">
+      <img src="img/more9.jpg" loading="lazy" class="maker_img img_cover" alt="SVG animation of a Pikachu">
       <p><a href="https://codepen.io/morganepeng">CodePen SVG</a></p>
       <p>I took Cassie Evans's SVG animation masterclass and had fun making these CodePens.</p>
     </div>
@@ -111,17 +112,21 @@
   <div class="grid_md">
     <h1>Biographies</h1>
     <div class="grid_md_span_2 grid_mt_3">
-      <div class="callout_section">
-        <p class="text_bold">Bio in English</p>
+      <div class="callout_section" data-tabs>
+        <div class="tabs" role="tablist" aria-label="Bio language">
+          <button type="button" role="tab" id="bio-tab-en" aria-selected="true" aria-controls="bio-en">Bio</button>
+          <button type="button" role="tab" id="bio-tab-fr" aria-selected="false" aria-controls="bio-fr" tabindex="-1">In French 🇫🇷</button>
+        </div>
+        <div role="tabpanel" id="bio-en" aria-labelledby="bio-tab-en">
       <p>Morgane is a Managing Director with 15+ years of experience leading design, product, and transformation programmes in complex financial environments. Currently Global Head of Design and UK AI Officer at Societe Generale CIB, she helps deliver and shape digital products for start-ups, corporates, and financial institutions across cross-functional teams and countries. Morgane brings a design mindset to complex challenges, blending user insights with technical feasibility to maximise business impact.</p>
       <p>Outside of work, she mentors, speaks at international conferences, and tinkers with emerging trends through side projects, such as running a solopreneur crochet business and contributing to a crowdfunded indie video game.</p>
-      </div>
-      <div class="callout_section my_3" lang="fr">
-        <p class="text_bold">Bio in French</p>
+        </div>
+        <div role="tabpanel" id="bio-fr" aria-labelledby="bio-tab-fr" lang="fr" hidden>
       <p>Morgane Peng est Managing Director à la Société Générale CIB, où elle est responsable monde du design produit et AI Officer pour le Royaume-Uni. Avec un parcours entrepreneurial dans les industries numériques, culturelles et créatives, elle s’est aventurée dans divers domaines du conseil en entreprise, de la finance de marché, du design et de la tech.</p>
       <p>Parallèlement à sa carrière, Morgane intervient dans des conférences internationales, s'investit dans le mentorat, et explore les nouvelles tendances via ses projets personnels, notamment son activité de solopreneur crochet et sa participation à un jeu vidéo indépendant financé sur Kickstarter.</p>
+        </div>
       </div>
-    </div> 
+    </div>
   </div>    
 </div>
 
